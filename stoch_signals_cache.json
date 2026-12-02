@@ -5623,7 +5623,7 @@
       "price": 3530.0,
       "change_pct": -0.84,
       "turnover_ty": 0.09,
-      "vol_now": 26600,
+      "vol_now": 26604,
       "vol20_mean": 82644,
       "vol_surge": 0.32,
       "stoch_k": 11.5,
@@ -10142,5 +10142,5 @@
       "rank": 405
     }
   ],
-  "updated_at": "2026-12-02 09:00:08"
+  "updated_at": "2026-12-02 09:30:34"
 }
