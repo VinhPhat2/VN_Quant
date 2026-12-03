@@ -8695,7 +8695,7 @@
       "symbol": "SJS",
       "sector": "Bất động sản",
       "date": "03/12/2026",
-      "price": 51000.0,
+      "price": 32568.6,
       "change_pct": -1.35,
       "turnover_ty": 242.38,
       "vol_now": 4747725,
@@ -8712,8 +8712,8 @@
       "signal_type": "SELL",
       "status_desc": "%K=42.7 vừa cắt xuống %D=47.3 (Điểm bán chuẩn)",
       "score": 17.73,
-      "target": 54223.0,
-      "stop_loss": 48583.0,
+      "target": 34627.0,
+      "stop_loss": 31025.0,
       "rank": 348
     },
     {
@@ -10142,5 +10142,5 @@
       "rank": 405
     }
   ],
-  "updated_at": "2026-12-03 10:47:28"
+  "updated_at": "2026-12-03 11:52:24"
 }
