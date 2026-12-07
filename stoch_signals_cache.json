@@ -5020,7 +5020,7 @@
       "symbol": "BID",
       "sector": "Ngân hàng",
       "date": "07/12/2026",
-      "price": 29350.0,
+      "price": 24879.995,
       "change_pct": -1.84,
       "turnover_ty": 158.94,
       "vol_now": 5370245,
@@ -5037,8 +5037,8 @@
       "signal_type": "OVERSOLD",
       "status_desc": "Vùng đáy gom (K=13.8 < 20)",
       "score": 63.12,
-      "target": 30464.0,
-      "stop_loss": 28514.0,
+      "target": 25825.0,
+      "stop_loss": 24172.0,
       "rank": 201
     },
     {
@@ -8220,7 +8220,7 @@
       "symbol": "MSB",
       "sector": "Ngân hàng",
       "date": "07/12/2026",
-      "price": 15900.0,
+      "price": 14720.22,
       "change_pct": -0.62,
       "turnover_ty": 1997.16,
       "vol_now": 123935861,
@@ -8237,8 +8237,8 @@
       "signal_type": "BEARISH",
       "status_desc": "Xu hướng giảm / điều chỉnh (K=55.6 < D=65.8)",
       "score": 24.71,
-      "target": 16517.0,
-      "stop_loss": 15437.0,
+      "target": 15292.0,
+      "stop_loss": 14292.0,
       "rank": 329
     },
     {
@@ -9020,7 +9020,7 @@
       "symbol": "GDT",
       "sector": "Sản xuất & Tiêu dùng khác",
       "date": "07/12/2026",
-      "price": 16100.0,
+      "price": 15100.19,
       "change_pct": 0.0,
       "turnover_ty": 0.17,
       "vol_now": 10489,
@@ -9037,8 +9037,8 @@
       "signal_type": "SELL",
       "status_desc": "%K=56.7 vừa cắt xuống %D=61.5 (Điểm bán chuẩn)",
       "score": 16.33,
-      "target": 16374.0,
-      "stop_loss": 15894.0,
+      "target": 15357.0,
+      "stop_loss": 14907.0,
       "rank": 361
     },
     {
@@ -10142,5 +10142,5 @@
       "rank": 405
     }
   ],
-  "updated_at": "2026-12-07 09:58:15"
+  "updated_at": "2026-12-07 22:17:30"
 }
