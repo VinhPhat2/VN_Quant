@@ -2023,8 +2023,8 @@
       "price": 11600.0,
       "change_pct": -4.92,
       "turnover_ty": 1.51,
-      "vol_now": 125256,
-      "vol20_mean": 178399,
+      "vol_now": 125276,
+      "vol20_mean": 178400,
       "vol_surge": 0.7,
       "stoch_k": 2.2,
       "stoch_d": 9.2,
@@ -3845,7 +3845,7 @@
       "symbol": "GEE",
       "sector": "Dầu khí & Năng lượng",
       "date": "28/12/2026",
-      "price": 62400.0,
+      "price": 61900.8,
       "change_pct": -3.55,
       "turnover_ty": 87.3,
       "vol_now": 1399521,
@@ -3862,8 +3862,8 @@
       "signal_type": "BULLISH",
       "status_desc": "Xu hướng tăng (K=54.9 > D=53.3)",
       "score": 66.1,
-      "target": 66823.0,
-      "stop_loss": 59083.0,
+      "target": 66288.0,
+      "stop_loss": 58610.0,
       "rank": 154
     },
     {
@@ -9945,7 +9945,7 @@
       "symbol": "SHB",
       "sector": "Ngân hàng",
       "date": "28/12/2026",
-      "price": 10050.0,
+      "price": 9450.015,
       "change_pct": -1.47,
       "turnover_ty": 349.07,
       "vol_now": 34533145,
@@ -9962,8 +9962,8 @@
       "signal_type": "BEARISH",
       "status_desc": "Xu hướng giảm / điều chỉnh (K=40.7 < D=60.9)",
       "score": 14.88,
-      "target": 10330.0,
-      "stop_loss": 9840.0,
+      "target": 9713.0,
+      "stop_loss": 9253.0,
       "rank": 398
     },
     {
@@ -10142,5 +10142,5 @@
       "rank": 405
     }
   ],
-  "updated_at": "2026-12-28 08:17:09"
+  "updated_at": "2026-12-28 19:32:36"
 }
